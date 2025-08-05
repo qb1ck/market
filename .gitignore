@@ -1,0 +1,49 @@
+# OS
+.DS_Store
+Thumbs.db
+Icon?
+
+# Logs and caches
+*.log
+.phpunit.result.cache
+.phpunit.cache
+
+# Environment files
+.env
+.env.backup
+.env.production
+
+# Auth / IDE
+.phpactor.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+auth.json
+
+# Vendor / Node / Build
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+vite.svg
+
+# Laravel storage
+/storage/*.key
+/storage/pail
+/storage/app/
+/storage/framework/
+/storage/logs/
+
+# Docker (локальное окружение)
+.docker/
+docker-compose.override.yml
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
+# Laravel Sail
+sail
